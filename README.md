@@ -1,6 +1,6 @@
 # WARNING
 
-**This repo is archived. Please check the forked one https://github.com/feederco/go-socket.io.**
+**This repo is archived. Please check forked repos https://github.com/sshaplygin/go-socket.io or https://github.com/feederco/go-socket.io.**
 
 # go-socket.io
 
